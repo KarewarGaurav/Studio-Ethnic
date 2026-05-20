@@ -35,15 +35,20 @@ export function Navbar(): React.ReactElement {
       <div className="flex w-full items-center justify-between gap-4 px-4 sm:px-6 lg:px-8 xl:px-10">
         <a
           href="#home"
-          className="flex items-center gap-2.5 sm:gap-3 group min-w-0 shrink-0"
+          className="flex items-center gap-3 sm:gap-3.5 group min-w-0 shrink-0"
           aria-label="Studio Ethnic — Home"
         >
-          <span className="relative inline-block h-9 w-9 sm:h-10 sm:w-10 lg:h-11 lg:w-11 shrink-0 overflow-hidden rounded-full ring-1 ring-bone/15">
+          <span className="relative inline-flex items-center justify-center h-12 w-12 sm:h-14 sm:w-14 lg:h-16 lg:w-16 shrink-0">
             <img
               src="/Favicon.png"
-              alt="Studio Ethnic"
-              className="h-full w-full object-cover"
+              alt="Studio Ethnic — a unit of SatRa Inc."
+              width={128}
+              height={128}
+              decoding="async"
               loading="eager"
+              draggable={false}
+              className="h-full w-full object-contain select-none drop-shadow-[0_2px_8px_rgba(0,0,0,0.45)]"
+              style={{ imageRendering: "auto" }}
             />
           </span>
           <span className="flex flex-col leading-tight min-w-0">
